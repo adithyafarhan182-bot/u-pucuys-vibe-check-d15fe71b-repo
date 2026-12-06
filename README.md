@@ -1,8 +1,8 @@
 # The Shared Fridge (utils_final2.ts)
 
-![make.fun](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)
-![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/adithyafarhan182-bot/u-pucuys-vibe-check-d15fe71b-repo/rank.svg)
-![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/adithyafarhan182-bot/u-pucuys-vibe-check-d15fe71b-repo/reward.svg)
+[![make.fun · u-pucuys-vibe-check-d15fe71b](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/adithyafarhan182-bot/u-pucuys-vibe-check-d15fe71b-repo/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/adithyafarhan182-bot/u-pucuys-vibe-check-d15fe71b-repo/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
 
 Entry for make.fun's **Vibe Check** bounty:
 https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b
